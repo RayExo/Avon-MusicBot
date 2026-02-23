@@ -1,3 +1,4 @@
+# This bot is a modified instance of "ByteCord" developed by [@bre4d777](https://github.com/bre4d777) 
 # Avon Discord Bot
 
 A highly modular Discord music bot using Shoukaku and Kazagumo with Lavalink integration.
@@ -56,7 +57,7 @@ npm run dev
 
 ## Credits
 
-Made with 🧡 by Team Avon
+coded by @bre4d777 (avon team didn't do shit)
 Leaked by CodeX
 
 ## License
